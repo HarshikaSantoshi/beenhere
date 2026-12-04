@@ -1,0 +1,35 @@
+{
+  "name": "beenhere",
+  "version": "0.1.0",
+  "description": "Your terminal remembers. When a command fails with an error you've fixed before, beenhere shows what fixed it, and it remembers why your team made decisions.",
+  "type": "module",
+  "bin": {
+    "beenhere": "bin/beenhere.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "cli",
+    "errors",
+    "memory",
+    "debugging",
+    "developer-tools",
+    "supermemory",
+    "team"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HarshikaSantoshi/beenhere.git"
+  },
+  "license": "MIT"
+}
